@@ -16,7 +16,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: release-drafter/release-drafter@v7
+      - uses: release-drafter/release-drafter@v8
         with:
           tag: ${{ github.event.inputs.tag || github.ref_name }}
           config-name: release-draft-template.yml
